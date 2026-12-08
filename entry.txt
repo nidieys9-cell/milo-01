@@ -1,0 +1,10 @@
+MILO FORMULA — Milo the Orange Cat and the Rain Lantern: one cat, one rain, one hum.
+CAT LOCK (paste verbatim every scene): Milo, small orange tabby, round face, big amber eyes, white chest, pink nose, short tail, red collar, brass bell.
+SOUND LOCK: rain drizzle -18dB all scenes; lantern hum 60Hz sine -24dB, grows as lantern nears; piano 72BPM A minor, swells at S4; warm narrator -12dB, a line per scene.
+TEMPLATE: CAT + SCENE + ACTION + CAMERA + LIGHT + SOUND. Seed 7701, 16:9, 24fps, 5s/shot.
+S1 Rainy street: Milo walks wet cobblestones, neon reflections, wide 35mm, cool 6500K.
+S2 Alley puddle: Milo stops, lantern glow ripples, low angle.
+S3 Lantern shop: Milo nudges door, warm 3200K spills out, close-up.
+S4 Lantern lights: Milo lifts paw, lantern ignites, amber halo, push-in.
+S5 Glow: Milo sits under lantern, rain eases, dawn, pull-back.
+WORKFLOW: 1 Flux stills. 2 Kling img2vid, last frame=next first. 3 DaVinci teal-orange grade. 4 Mix to -14LUFS. 5 QC: same cat, same hum, no drift.
